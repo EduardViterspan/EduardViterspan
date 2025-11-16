@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 my Name is Eduard Viterspan and my plan for 2026 is to start learning coding!
 
 <!--
 **EduardViterspan/EduardViterspan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
